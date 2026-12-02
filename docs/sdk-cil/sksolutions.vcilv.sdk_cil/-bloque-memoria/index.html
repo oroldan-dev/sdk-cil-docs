@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>BloqueMemoria</title>
+    <link href="../../../images/logo-icon.svg" rel="icon" type="image/svg">
+    <script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../styles/font-jb-sans-auto.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/clipboard.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/symbol-parameters-wrapper_deferred.js" defer="defer"></script>
+</head>
+<body>
+    <div class="root">
+<nav class="navigation" id="navigation-wrapper">
+    <div class="navigation--inner">
+        <div class="navigation-title">
+            <button class="menu-toggle" id="menu-toggle" type="button">toggle menu</button>
+            <div class="library-name">
+                    <a class="library-name--link" href="../../../index.html">
+                            sdk-cil
+                    </a>
+            </div>
+            <div class="library-version">
+            </div>
+        </div>
+        <div class="filter-section" id="filter-section">
+                <button class="platform-tag platform-selector jvm-like" data-active="" data-filter=":sdk-cil:dokkaHtml/release">androidJvm</button>
+        </div>
+    </div>
+    <div class="navigation-controls">
+        <button class="navigation-controls--btn navigation-controls--theme" id="theme-toggle-button" type="button">switch theme</button>
+        <div class="navigation-controls--btn navigation-controls--search" id="searchBar" role="button">search in API</div>
+    </div>
+</nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="sidebar--inner" id="sideMenu"></div>
+            </div>
+            <div id="main">
+<div class="main-content" data-page-type="classlike" id="content" pageIds="sdk-cil::sksolutions.vcilv.sdk_cil/BloqueMemoria///PointingToDeclaration//2115867923">
+  <div class="breadcrumbs"><a href="../../../index.html">sdk-cil</a><span class="delimiter">/</span><a href="../index.html">sksolutions.vcilv.sdk_cil</a><span class="delimiter">/</span><span class="current">BloqueMemoria</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Bloque</span><wbr></wbr><span><span>Memoria</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">enum </span><a href="index.html">BloqueMemoria</a> : <a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-enum/index.html">Enum</a><span class="token operator">&lt;</span><a href="index.html">BloqueMemoria</a><span class="token operator">&gt; </span></div><p class="paragraph">Bloques de la memoria del control (CILV-2.0): mediciones y eventos.</p><p class="paragraph">La memoria se organiza en sectores; cada sector guarda registros de tamaño fijo.</p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button><button class="section-tab" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION,EXTENSION_PROPERTY,EXTENSION_FUNCTION">Members &amp; Extensions</button><button class="section-tab" data-togglable="ENTRY">Entries</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="ENTRY">
+        <h2 class="">Entries</h2>
+        <div class="table"><a data-name="2022541184%2FClasslikes%2F2115867923" anchor-label="MEDICIONES" id="2022541184%2FClasslikes%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-togglable="ENTRY" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-m-e-d-i-c-i-o-n-e-s/index.html">MEDICIONES</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="2022541184%2FClasslikes%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><div class="block"><a href="-m-e-d-i-c-i-o-n-e-s/index.html">MEDICIONES</a></div></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-410663658%2FClasslikes%2F2115867923" anchor-label="EVENTOS" id="-410663658%2FClasslikes%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-togglable="ENTRY" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-e-v-e-n-t-o-s/index.html">EVENTOS</a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-410663658%2FClasslikes%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><div class="block"><a href="-e-v-e-n-t-o-s/index.html">EVENTOS</a></div></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="TYPE">
+        <h2 class="">Types</h2>
+        <div class="table"><a data-name="976903969%2FClasslikes%2F2115867923" anchor-label="Companion" id="976903969%2FClasslikes%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="-companion/index.html"><span><span>Companion</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="976903969%2FClasslikes%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">object </span><a href="-companion/index.html">Companion</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="PROPERTY">
+        <h2 class="">Properties</h2>
+        <div class="table"><a data-name="-42746351%2FProperties%2F2115867923" anchor-label="bytesIgnorados" id="-42746351%2FProperties%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="bytes-ignorados.html"><span>bytes</span><wbr></wbr><span><span>Ignorados</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-42746351%2FProperties%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="bytes-ignorados.html">bytesIgnorados</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">Cuántos bytes de cola sobran en cada sector de <a href="-companion/-s-e-c-t-o-r_-b-y-t-e-s.html">SECTOR_BYTES</a>.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="769160831%2FProperties%2F2115867923" anchor-label="bytesUtiles" id="769160831%2FProperties%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="bytes-utiles.html"><span>bytes</span><wbr></wbr><span><span>Utiles</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="769160831%2FProperties%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="bytes-utiles.html">bytesUtiles</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">Bytes que sí contienen registros. El resto del sector es relleno.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="766783114%2FProperties%2F2115867923" anchor-label="entries" id="766783114%2FProperties%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="entries.html"><span><span>entries</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="766783114%2FProperties%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="entries.html">entries</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin.enums/-enum-entries/index.html">EnumEntries</a><span class="token operator">&lt;</span><a href="index.html">BloqueMemoria</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Returns a representation of an immutable list of all enum entries, in the order they're declared.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-372974862%2FProperties%2F2115867923" anchor-label="name" id="-372974862%2FProperties%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-tipo-control/-d-e-s-c-o-n-o-c-i-d-o/index.html#-372974862%2FProperties%2F2115867923"><span><span>name</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-372974862%2FProperties%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="../-tipo-control/-d-e-s-c-o-n-o-c-i-d-o/index.html#-372974862%2FProperties%2F2115867923">name</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-string/index.html">String</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-739389684%2FProperties%2F2115867923" anchor-label="ordinal" id="-739389684%2FProperties%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../-tipo-control/-d-e-s-c-o-n-o-c-i-d-o/index.html#-739389684%2FProperties%2F2115867923"><span><span>ordinal</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-739389684%2FProperties%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="../-tipo-control/-d-e-s-c-o-n-o-c-i-d-o/index.html#-739389684%2FProperties%2F2115867923">ordinal</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-436490361%2FProperties%2F2115867923" anchor-label="primerSector" id="-436490361%2FProperties%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="primer-sector.html"><span>primer</span><wbr></wbr><span><span>Sector</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-436490361%2FProperties%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="primer-sector.html">primerSector</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1682712990%2FProperties%2F2115867923" anchor-label="registroBytes" id="-1682712990%2FProperties%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="registro-bytes.html"><span>registro</span><wbr></wbr><span><span>Bytes</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1682712990%2FProperties%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="registro-bytes.html">registroBytes</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="613275527%2FProperties%2F2115867923" anchor-label="registrosPorSector" id="613275527%2FProperties%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="registros-por-sector.html"><span>registros</span><wbr></wbr><span>Por</span><wbr></wbr><span><span>Sector</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="613275527%2FProperties%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="registros-por-sector.html">registrosPorSector</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1405571604%2FProperties%2F2115867923" anchor-label="sectores" id="-1405571604%2FProperties%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="sectores.html"><span><span>sectores</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1405571604%2FProperties%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="sectores.html">sectores</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin.ranges/-int-range/index.html">IntRange</a></div><div class="brief "><p class="paragraph">Todos los sectores del bloque, en orden natural.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1404731294%2FProperties%2F2115867923" anchor-label="totalSectores" id="-1404731294%2FProperties%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="total-sectores.html"><span>total</span><wbr></wbr><span><span>Sectores</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1404731294%2FProperties%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="total-sectores.html">totalSectores</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1539689484%2FProperties%2F2115867923" anchor-label="ultimoSector" id="1539689484%2FProperties%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="ultimo-sector.html"><span>ultimo</span><wbr></wbr><span><span>Sector</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1539689484%2FProperties%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">val </span><a href="ultimo-sector.html">ultimoSector</a><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a></div><div class="brief "><p class="paragraph">Último sector del bloque, inclusive.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div data-togglable="FUNCTION">
+        <h2 class="">Functions</h2>
+        <div class="table"><a data-name="-514327352%2FFunctions%2F2115867923" anchor-label="sectoresConDatos" id="-514327352%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-togglable="EXTENSION_FUNCTION" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="../sectores-con-datos.html"><span>sectores</span><wbr></wbr><span>Con</span><wbr></wbr><span><span>Datos</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-514327352%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="index.html">BloqueMemoria</a><span class="token punctuation">.</span><a href="../sectores-con-datos.html"><span class="token function">sectoresConDatos</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">bitmap<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Sectores con datos según el estado de la memoria, numerados en el espacio del bloque (desde <a href="primer-sector.html">BloqueMemoria.primerSector</a>).</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1348542290%2FFunctions%2F2115867923" anchor-label="valueOf" id="1348542290%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="value-of.html"><span>value</span><wbr></wbr><span><span>Of</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1348542290%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="value-of.html"><span class="token function">valueOf</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">value<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span><span class="token operator">: </span><a href="index.html">BloqueMemoria</a></div><div class="brief "><p class="paragraph">Returns the enum constant of this type with the specified name. The string must match exactly an identifier used to declare an enum constant in this type. (Extraneous whitespace characters are not permitted.)</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1852292130%2FFunctions%2F2115867923" anchor-label="values" id="-1852292130%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="values.html"><span><span>values</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1852292130%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">fun </span><a href="values.html"><span class="token function">values</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span><span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-array/index.html">Array</a><span class="token operator">&lt;</span><a href="index.html">BloqueMemoria</a><span class="token operator">&gt;</span></div><div class="brief "><p class="paragraph">Returns an array containing the constants of this enum type, in the order they're declared.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      <div class="footer">
+        <span class="go-to-top-icon"><a href="#content" id="go-to-top-link"></a></span><span>(c) 2025 SK Solutions</span><span
+                class="pull-right"><span>Generated by </span><a
+                href="https://github.com/Kotlin/dokka"><span>dokka</span><span class="padded-icon"></span></a></span>
+      </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

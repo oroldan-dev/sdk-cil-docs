@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html class="no-js">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1" charset="UTF-8">
+    <title>MemoryDownloadListener</title>
+    <link href="../../../images/logo-icon.svg" rel="icon" type="image/svg">
+    <script>var pathToRoot = "../../../";</script>
+    <script>document.documentElement.classList.replace("no-js","js");</script>
+    <script>const storage = localStorage.getItem("dokka-dark-mode")
+    if (storage == null) {
+        const osDarkSchemePreferred = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        if (osDarkSchemePreferred === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    } else {
+        const savedDarkMode = JSON.parse(storage)
+        if(savedDarkMode === true) {
+            document.getElementsByTagName("html")[0].classList.add("theme-dark")
+        }
+    }
+    </script>
+<script type="text/javascript" src="https://unpkg.com/kotlin-playground@1/dist/playground.min.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/sourceset_dependencies.js" async="async"></script>
+<link href="../../../styles/style.css" rel="Stylesheet">
+<link href="../../../styles/main.css" rel="Stylesheet">
+<link href="../../../styles/prism.css" rel="Stylesheet">
+<link href="../../../styles/logo-styles.css" rel="Stylesheet">
+<link href="../../../styles/font-jb-sans-auto.css" rel="Stylesheet">
+<script type="text/javascript" src="../../../scripts/clipboard.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/navigation-loader.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/platform-content-handler.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/main.js" defer="defer"></script>
+<script type="text/javascript" src="../../../scripts/prism.js" async="async"></script>
+<script type="text/javascript" src="../../../scripts/symbol-parameters-wrapper_deferred.js" defer="defer"></script>
+</head>
+<body>
+    <div class="root">
+<nav class="navigation" id="navigation-wrapper">
+    <div class="navigation--inner">
+        <div class="navigation-title">
+            <button class="menu-toggle" id="menu-toggle" type="button">toggle menu</button>
+            <div class="library-name">
+                    <a class="library-name--link" href="../../../index.html">
+                            sdk-cil
+                    </a>
+            </div>
+            <div class="library-version">
+            </div>
+        </div>
+        <div class="filter-section" id="filter-section">
+                <button class="platform-tag platform-selector jvm-like" data-active="" data-filter=":sdk-cil:dokkaHtml/release">androidJvm</button>
+        </div>
+    </div>
+    <div class="navigation-controls">
+        <button class="navigation-controls--btn navigation-controls--theme" id="theme-toggle-button" type="button">switch theme</button>
+        <div class="navigation-controls--btn navigation-controls--search" id="searchBar" role="button">search in API</div>
+    </div>
+</nav>
+        <div id="container">
+            <div class="sidebar" id="leftColumn">
+                <div class="sidebar--inner" id="sideMenu"></div>
+            </div>
+            <div id="main">
+<div class="main-content" data-page-type="classlike" id="content" pageIds="sdk-cil::sksolutions.vcilv.sdk_cil/MemoryDownloadListener///PointingToDeclaration//2115867923">
+  <div class="breadcrumbs"><a href="../../../index.html">sdk-cil</a><span class="delimiter">/</span><a href="../index.html">sksolutions.vcilv.sdk_cil</a><span class="delimiter">/</span><span class="current">MemoryDownloadListener</span></div>
+  <div class="cover ">
+    <h1 class="cover"><span>Memory</span><wbr></wbr><span>Download</span><wbr></wbr><span><span>Listener</span></span></h1>
+    <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">interface </span><a href="index.html">MemoryDownloadListener</a></div><p class="paragraph">Avance de la descarga de memoria nueva (controles con memoria por sectores).</p><p class="paragraph">Todos los callbacks llegan en el hilo principal. Si algo falla, llega <a href="on-error.html">onError</a> y no habrá más llamadas: no hace falta vigilar un estado aparte.</p></div></div>
+  </div>
+  <div class="tabbedcontent">
+    <div class="tabs-section" tabs-section="tabs-section"><button class="section-tab" data-active="" data-togglable="CONSTRUCTOR,TYPE,PROPERTY,FUNCTION">Members</button></div>
+    <div class="tabs-section-body">
+      <div data-togglable="FUNCTION">
+        <h2 class="">Functions</h2>
+        <div class="table"><a data-name="1323378849%2FFunctions%2F2115867923" anchor-label="onCompletada" id="1323378849%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-completada.html"><span>on</span><wbr></wbr><span><span>Completada</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1323378849%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-completada.html"><span class="token function">onCompletada</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sectoresFallidos<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">&gt;</span><span class="token operator"> = </span>emptyList()<span class="token punctuation">, </span></span><span class="parameter ">sectoresDudosos<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">&gt;</span><span class="token operator"> = </span>emptyList()</span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Fin de la descarga, con el parte de lo que no salió limpio.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1006632495%2FFunctions%2F2115867923" anchor-label="onDescargaDetenidaSinRed" id="1006632495%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-descarga-detenida-sin-red.html"><span>on</span><wbr></wbr><span>Descarga</span><wbr></wbr><span>Detenida</span><wbr></wbr><span>Sin</span><wbr></wbr><span><span>Red</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1006632495%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-descarga-detenida-sin-red.html"><span class="token function">onDescargaDetenidaSinRed</span></a><span class="token punctuation">(</span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">La descarga se detuvo por falta de red. No se borró nada y se cierra la conexión con el control. Llega antes de <code class="lang-kotlin">onDisconnected</code>, para poder mostrar un aviso claro (conectarse a WiFi/datos y reintentar) en vez del genérico de desconexión. Implementación vacía por omisión.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1783958319%2FFunctions%2F2115867923" anchor-label="onError" id="-1783958319%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-error.html"><span>on</span><wbr></wbr><span><span>Error</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1783958319%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">abstract </span><span class="token keyword">fun </span><a href="on-error.html"><span class="token function">onError</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">error<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-throwable/index.html">Throwable</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1552165305%2FFunctions%2F2115867923" anchor-label="onEventos" id="1552165305%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-eventos.html"><span>on</span><wbr></wbr><span><span>Eventos</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1552165305%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-eventos.html"><span class="token function">onEventos</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sector<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">registros<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../-evento-memoria/index.html">EventoMemoria</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Eventos ya decodificados de un sector. Vacío si el sector no tenía datos.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="95022396%2FFunctions%2F2115867923" anchor-label="onMediciones" id="95022396%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-mediciones.html"><span>on</span><wbr></wbr><span><span>Mediciones</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="95022396%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-mediciones.html"><span class="token function">onMediciones</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sector<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">registros<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../-medicion/index.html">Medicion</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Mediciones ya decodificadas de un sector. Vacío si el sector no tenía datos.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="1482984030%2FFunctions%2F2115867923" anchor-label="onPlan" id="1482984030%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-plan.html"><span>on</span><wbr></wbr><span><span>Plan</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="1482984030%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-plan.html"><span class="token function">onPlan</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">tipo<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-string/index.html">String</a><span class="token punctuation">, </span></span><span class="parameter ">sectores<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Qué sectores se van a bajar, en orden. Útil para dimensionar la barra de progreso.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1938597702%2FFunctions%2F2115867923" anchor-label="onProgreso" id="-1938597702%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-progreso.html"><span>on</span><wbr></wbr><span><span>Progreso</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1938597702%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-progreso.html"><span class="token function">onProgreso</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sectoresLeidos<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">sectoresTotales<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1884629536%2FFunctions%2F2115867923" anchor-label="onRegistrosCrudos" id="-1884629536%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-registros-crudos.html"><span>on</span><wbr></wbr><span>Registros</span><wbr></wbr><span><span>Crudos</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1884629536%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-registros-crudos.html"><span class="token function">onRegistrosCrudos</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sector<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">registros<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin.collections/-list/index.html">List</a><span class="token operator">&lt;</span><a href="../-registro-crudo/index.html">RegistroCrudo</a><span class="token operator">&gt;</span></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph"><strong>Los registros crudos del sector: esto es lo que se recolecta.</strong></p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-323508559%2FFunctions%2F2115867923" anchor-label="onSectorBorrado" id="-323508559%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-sector-borrado.html"><span>on</span><wbr></wbr><span>Sector</span><wbr></wbr><span><span>Borrado</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-323508559%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-sector-borrado.html"><span class="token function">onSectorBorrado</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sector<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a></span></span><span class="token punctuation">)</span></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="-1157771652%2FFunctions%2F2115867923" anchor-label="onSectorCrudo" id="-1157771652%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-sector-crudo.html"><span>on</span><wbr></wbr><span>Sector</span><wbr></wbr><span><span>Crudo</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="-1157771652%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-sector-crudo.html"><span class="token function">onSectorCrudo</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sector<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">bytes<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-byte-array/index.html">ByteArray</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">El sector entero tal como lo mandó el control.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="501436924%2FFunctions%2F2115867923" anchor-label="onSectorFallido" id="501436924%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-sector-fallido.html"><span>on</span><wbr></wbr><span>Sector</span><wbr></wbr><span><span>Fallido</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="501436924%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-sector-fallido.html"><span class="token function">onSectorFallido</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sector<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-int/index.html">Int</a><span class="token punctuation">, </span></span><span class="parameter ">motivo<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Un sector no se pudo leer y la descarga siguió sin él.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+<a data-name="967756509%2FFunctions%2F2115867923" anchor-label="onSesion" id="967756509%2FFunctions%2F2115867923" data-filterable-set=":sdk-cil:dokkaHtml/release"></a>
+          <div class="table-row" data-filterable-current=":sdk-cil:dokkaHtml/release" data-filterable-set=":sdk-cil:dokkaHtml/release">
+            <div class="main-subrow keyValue ">
+              <div class=""><span class="inline-flex">
+                  <div><a href="on-sesion.html"><span>on</span><wbr></wbr><span><span>Sesion</span></span></a></div>
+<span class="anchor-wrapper"><span class="anchor-icon" pointing-to="967756509%2FFunctions%2F2115867923"></span>
+                    <div class="copy-popup-wrapper "><span class="copy-popup-icon"></span><span>Link copied to clipboard</span></div>
+                  </span></span></div>
+              <div>
+                <div class="title">
+                  <div class="platform-hinted " data-platform-hinted="data-platform-hinted"><div class="content sourceset-dependent-content" data-active="" data-togglable=":sdk-cil:dokkaHtml/release"><div class="symbol monospace"><span class="token keyword">open </span><span class="token keyword">fun </span><a href="on-sesion.html"><span class="token function">onSesion</span></a><span class="token punctuation">(</span><span class="parameters "><span class="parameter ">sesion<span class="token operator">: </span><a href="https://kotlinlang.org/api/latest/jvm/stdlib/kotlin-stdlib/kotlin/-string/index.html">String</a></span></span><span class="token punctuation">)</span></div><div class="brief "><p class="paragraph">Identificador de esta descarga. Llega una vez, al empezar, y es el mismo valor que acompaña a cada registro subido, para poder localizar y agrupar en tu backend los datos de esta descarga. Si el SDK reinicia la descarga por su cuenta, llega de nuevo con el id nuevo.</p></div></div></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      <div class="footer">
+        <span class="go-to-top-icon"><a href="#content" id="go-to-top-link"></a></span><span>(c) 2025 SK Solutions</span><span
+                class="pull-right"><span>Generated by </span><a
+                href="https://github.com/Kotlin/dokka"><span>dokka</span><span class="padded-icon"></span></a></span>
+      </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
